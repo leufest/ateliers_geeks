@@ -1,0 +1,216 @@
+
+/*https://css-pattern.com/*/
+
+body{
+  width: 100vw; /*la page fait exactement la largeur de l'écran*/
+  height: 100vh; /*la page fait exactement la hauteur de l'écran*/
+  overflow: hidden; /*pas de barre de défilement*/
+}
+
+.mot{
+  position: absolute; /*rendre leur position indépendante des autres éléments*/
+
+  margin: 0; /*sa marge extérieure*/
+  padding: 2vh 0; /*sa marge intérieure*/
+
+  display: flex;
+  align-items: center;
+  justify-content: center; /*centrer le contenu horizontalement et verticalement*/
+
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive; /*police de caractère*/
+  font-size: 4vw; /*taille du texte*/
+  line-height: normal; /*hauteur de ligne*/
+  font-weight: regular; /*graisse du texte*/
+  font-style: normal; /*style du texte*/
+
+  color: rgb(115, 11, 11); /*couleur du texte*/
+  background-color: white; /*couleur de fond*/
+
+  border: 2px solid black; /*épaisseur et couleur de la bordure*/
+  border-radius: 20px; /*arrondir les coins*/
+}
+
+.mot_1{
+  top: 5%; /*distance depuis le haut de l'écran*/
+  left: 3%; /*distance depuis la gauche de l'écran*/
+  width: 20%; /*sa largeur*/
+  height: 12%; /*sa hauteur*/
+  animation: couleur 4s infinite; /*joue l'animation "couleur" décrite ci-dessous, qui dure 4 secondes, en boucle*/
+}
+
+@keyframes couleur{
+  0%   { color: hotpink; } /*au début (0s) : rose*/
+  25%  { color: orange; } /*au quart du temps (1s) : orange*/
+  50%  { color: limegreen; } /*à la moitié (2s) : vert*/
+  75%  { color: dodgerblue; } /*aux trois quarts (3s) : bleu*/
+  100% { color: hotpink; } /*à la fin (4s) : de nouveau rose, pour que la boucle ne saute pas*/
+}
+
+.mot_2{
+  top: 12%;
+  left: 38%;
+  width: 18%;
+  height: 16%;
+  animation: fond 4s infinite;
+}
+
+@keyframes fond{
+  0%   { background-color: white; }
+  40%  { background-color: yellow; }
+  60%  { background-color: yellow; }
+  100% { background-color: white; }
+}
+
+.mot_3{
+  top: 4%;
+  left: 72%;
+  width: 16%;
+  height: 10%;
+  animation: taille 1.5s infinite;
+}
+
+@keyframes taille{
+  0%   { transform: scale(1); }
+  10%  { transform: scale(1.3); }
+  20%  { transform: scale(1); }
+  30%  { transform: scale(1.3); }
+  40%  { transform: scale(1); }
+  100% { transform: scale(1); }
+}
+
+.mot_4{
+  top: 30%;
+  left: 75%;
+  width: 22%;
+  height: 15%;
+  animation: rotation 3s infinite;
+}
+
+@keyframes rotation{
+  0%   { transform: rotate(0deg); }
+  30%  { transform: rotate(360deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.mot_5{
+  top: 40%;
+  left: 3%;
+  width: 17%;
+  height: 18%;
+  animation: deplacement 4s infinite;
+}
+
+@keyframes deplacement{
+  0%   { transform: translate(0, 0); }
+  25%  { transform: translate(2vw, 0); }
+  50%  { transform: translate(2vw, 3vh); }
+  75%  { transform: translate(0, 3vh); }
+  100% { transform: translate(0, 0); }
+}
+
+.mot_6{
+  top: 35%;
+  left: 40%;
+  width: 22%;
+  height: 10%;
+  animation: ombre-texte 3s infinite;
+}
+
+@keyframes ombre-texte{
+  0%   { text-shadow: 0 0 0 purple; }
+  25%  { text-shadow: 8px 8px 0 purple; }
+  50%  { text-shadow: 0 0 0 purple; }
+  75%  { text-shadow: -8px 8px 0 purple; }
+  100% { text-shadow: 0 0 0 purple; }
+}
+
+.mot_7{
+  top: 55%;
+  left: 58%;
+  width: 19%;
+  height: 14%;
+  animation: ombre-boite 3s infinite;
+}
+
+@keyframes ombre-boite{
+  0%   { box-shadow: 0 0 0 0 hotpink; }
+  20%  { box-shadow: 0 0 30px 15px hotpink; }
+  100% { box-shadow: 0 0 0 0 hotpink; }
+}
+
+.mot_8{
+  top: 70%;
+  left: 80%;
+  width: 16%;
+  height: 17%;
+  animation: transparence 3s infinite;
+}
+
+@keyframes transparence{
+  0%   { opacity: 1; }
+  70%  { opacity: 1; }
+  75%  { opacity: 0; }
+  80%  { opacity: 1; }
+  85%  { opacity: 0; }
+  90%  { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+.mot_9{
+  top: 82%;
+  left: 30%;
+  width: 21%;
+  height: 8%;
+  animation: flou 3s infinite;
+}
+
+@keyframes flou{
+  0%   { filter: blur(0px); }
+  90%  { filter: blur(6px); }
+  100% { filter: blur(0px); }
+}
+
+.mot_10{
+  top: 72%;
+  left: 4%;
+  width: 18%;
+  height: 15%;
+  animation: trois-d 4s infinite;
+}
+
+@keyframes trois-d{
+  0%   { transform: perspective(400px) rotateY(0deg); }
+  25%  { transform: perspective(400px) rotateY(180deg); }
+  50%  { transform: perspective(400px) rotateY(180deg); }
+  75%  { transform: perspective(400px) rotateY(360deg); }
+  100% { transform: perspective(400px) rotateY(360deg); }
+}
+
+.mot_11{
+  top: 60%;
+  left: 26%;
+  width: 22%;
+  height: 12%;
+  animation: lettres 3s infinite;
+}
+
+@keyframes lettres{
+  0%   { letter-spacing: 0; }
+  40%  { letter-spacing: 1vw; }
+  70%  { letter-spacing: -0.5vw; }
+  100% { letter-spacing: 0; }
+}
+
+.mot_12{
+  top: 24%;
+  left: 20%;
+  width: 17%;
+  height: 18%;
+  transition: all 0.5s;
+}
+
+.mot_12:hover{
+  color: white;
+  background-color: purple;
+  transform: rotate(-10deg) scale(1.2);
+}
