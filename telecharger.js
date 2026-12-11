@@ -8,7 +8,7 @@ let adresseZip = "https://github.com/leufest/ateliers_geeks/archive/refs/heads/m
 // créer le bouton
 let bouton = document.createElement("a");
 bouton.href = adresseZip;
-bouton.textContent = "télécharger le site";
+bouton.textContent = "télécharger";
 bouton.className = "bouton-telecharger";
 document.body.appendChild(bouton);
 
