@@ -1,0 +1,3 @@
+# fichiers qui restent sur GitHub mais ne sont PAS mis dans le .zip téléchargé
+telecharger.js export-ignore
+.gitattributes export-ignore

@@ -4,7 +4,13 @@
 body{
   width: 100vw; /*la page fait exactement la largeur de l'écran*/
   height: 100vh; /*la page fait exactement la hauteur de l'écran*/
+  margin: 0; /*pas de marge autour de la page*/
   overflow: hidden; /*pas de barre de défilement*/
+
+  /* LE FOND EN MOSAÏQUE */
+  background-color: lightyellow; /*la couleur derrière les ronds*/
+  background-image: radial-gradient(circle, dodgerblue 15px, transparent 15px); /*un rond bleu de 15px de rayon*/
+  background-size: 25px 60px; /*espacement entre chaque répétition*/
 }
 
 .mot{
